@@ -1,0 +1,67 @@
+{
+  "name": "masters-research-skills",
+  "owner": {
+    "name": "Guanhsin OU"
+  },
+  "metadata": {
+    "description": "Claude Code skills for Chinese-speaking master's students, built for academic and research work",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "paper-reader",
+      "description": "Style guide for reading and explaining research papers, especially in robotics, VLA models, computer vision, machine learning and reinforcement learning: concrete, direct explanations of methods, results and related work, anchored with analogies or examples.",
+      "version": "4.0.0",
+      "author": { "name": "Guanhsin OU" },
+      "license": "CC-BY-NC-SA-4.0",
+      "homepage": "https://github.com/OU-GC/Practical-Claude-Code-Skills-for-Chinese-speaking-Masters-Students",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/paper-reader"]
+    },
+    {
+      "name": "report-writer",
+      "description": "Working pattern for academic reports in Word, Markdown or PowerPoint: draft in Markdown first for review, write English first and then translate to Chinese, keep wording aligned to one source of truth, and never overwrite the user's manual edits.",
+      "version": "3.0.0",
+      "author": { "name": "Guanhsin OU" },
+      "license": "CC-BY-NC-SA-4.0",
+      "homepage": "https://github.com/OU-GC/Practical-Claude-Code-Skills-for-Chinese-speaking-Masters-Students",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/report-writer"]
+    },
+    {
+      "name": "science-confirmer",
+      "description": "Requires search-verified, evidence-based answers whenever a response claims how some part of the world works, across the natural, medical, technical, social and economic sciences, so that claims rest on sources rather than recall.",
+      "version": "1.0.0",
+      "author": { "name": "Guanhsin OU" },
+      "license": "CC-BY-NC-SA-4.0",
+      "homepage": "https://github.com/OU-GC/Practical-Claude-Code-Skills-for-Chinese-speaking-Masters-Students",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/science-confirmer"]
+    },
+    {
+      "name": "experiment-manager",
+      "description": "Planning and management rules for research experiments: configuration sources, verification, analysis plans with full disclosure, execution discipline, open decisions bounded by stage, how to discuss decisions with the user, and the document set.",
+      "version": "1.9.0",
+      "author": { "name": "Guanhsin OU" },
+      "license": "CC-BY-NC-SA-4.0",
+      "homepage": "https://github.com/OU-GC/Practical-Claude-Code-Skills-for-Chinese-speaking-Masters-Students",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/experiment-manager"]
+    },
+    {
+      "name": "cswap-successor",
+      "description": "Resumes a project after switching Claude accounts or starting a new conversation: re-reads the project's documents, memory and earlier Claude Code transcripts, reloads the skills used before, reports where things stand, and waits for instructions.",
+      "version": "1.0.0",
+      "author": { "name": "Guanhsin OU" },
+      "license": "CC-BY-NC-SA-4.0",
+      "homepage": "https://github.com/OU-GC/Practical-Claude-Code-Skills-for-Chinese-speaking-Masters-Students",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/cswap-successor"]
+    }
+  ]
+}
