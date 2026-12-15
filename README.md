@@ -137,17 +137,38 @@ does not trigger on its own.
   memory, and earlier Claude Code transcripts for the same folder, condensed by
   the bundled [`recall_sessions.py`](skills/cswap-successor/scripts/recall_sessions.py)
   (standard library only, Python 3.8+).
-- **Read-only** — no edits, no commits, no starting or stopping jobs.
+- **Changes nothing** — no edits, no commits, no starting or stopping jobs. The
+  only visible effect is that it may open a Chrome window.
 - **Transcripts are leads, not facts** — claims from earlier sessions are
   checked against the current files and git; old requests are background, not
   instructions; secrets are never repeated.
 - **Reloads the skills used before** — knowledge and style skills only; skills
   that take actions are listed for the user to decide.
+- **Checks Claude in Chrome** — the extension connects only when it is signed in
+  to the same account as Claude Code. With one Chrome profile per account, the
+  bundled [`chrome_profile.py`](skills/cswap-successor/scripts/chrome_profile.py)
+  finds the profile of the active account and opens it if it is closed (Windows
+  only). It never signs in or out, and never reads cookies or passwords.
 - **Reports, then waits** — what is done, in progress and next, decisions
   already made, and what still needs confirming.
 
 It needs Claude Code, because it reads the local transcripts under
 `~/.claude/projects/`.
+
+**Optional: set up Chrome.** Only needed if you use Claude in Chrome with more
+than one Claude account; otherwise the skill skips this check. Do this once for
+each account:
+
+1. In Chrome, add a profile and sign in to it with the Google account that has
+   the same email address as the Claude account. The script matches the two by
+   email.
+2. In that profile, install the Claude in Chrome extension.
+3. Sign in to claude.ai and to the extension with that Claude account, and stay
+   signed in.
+
+After switching accounts, use the window of the matching profile instead of
+signing out. On macOS and Linux the script does not run, so open the right
+profile yourself.
 
 ## Installing
 
@@ -219,7 +240,9 @@ Practical-Claude-Code-Skills-for-Chinese-speaking-Masters-Students/
     │       └── lessons.md
     └── cswap-successor/
         ├── SKILL.md
-        └── scripts/recall_sessions.py
+        └── scripts/
+            ├── chrome_profile.py
+            └── recall_sessions.py
 ```
 
 ## License

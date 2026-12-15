@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Claude Code skills for Chinese-speaking master's students, built for academic and research work",
-    "version": "2.0.0"
+    "version": "2.1.0"
   },
   "plugins": [
     {
@@ -54,8 +54,8 @@
     },
     {
       "name": "cswap-successor",
-      "description": "Resumes a project after switching Claude accounts or starting a new conversation: re-reads the project's documents, memory and earlier Claude Code transcripts, reloads the skills used before, reports where things stand, and waits for instructions.",
-      "version": "1.0.0",
+      "description": "Resumes a project after switching Claude accounts or starting a new conversation: re-reads the project's documents, memory and earlier Claude Code transcripts, reloads the skills used before, checks that Chrome is on the profile of the active account, reports where things stand, and waits for instructions.",
+      "version": "1.2.0",
       "author": { "name": "Guanhsin OU" },
       "license": "CC-BY-NC-SA-4.0",
       "homepage": "https://github.com/OU-GC/Practical-Claude-Code-Skills-for-Chinese-speaking-Masters-Students",
